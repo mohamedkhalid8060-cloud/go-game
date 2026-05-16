@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1a1a2e;
+    height: 100vh; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;   
+}
+
+
+.welcome h1 {
+    font-size: 3rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin: 20px;
+    color: #00f2fe; 
+    text-shadow: 0 0 10px rgba(0, 242, 254, 0.5); }
+
+
+
+.chose button {
+    background: linear-gradient(45deg, #ff007f, #7f00ff); 
+    color: white;
+    border: none; 
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 15px 40px; 
+    border-radius: 50px; 
+    box-shadow: 0 4px 15px rgba(127, 0, 255, 0.4);
+    transition: all 0.3s ease; 
+}
+
+
+.chose button:hover {
+    transform: translateY(-3px); 
+    box-shadow: 0 6px 20px rgba(255, 0, 127, 0.6);
+    background: linear-gradient(45deg, #7f00ff, #ff007f); 
+}
+
+
+.chose button:active {
+    transform: translateY(1px); }
